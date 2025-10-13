@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <title>Console Budget Calculator</title>
+  </head>
+  <body>
+    <main>
+      <h1>Open console to see project</h1>
+      <p>Press F12 in Keyboard</p>
+      <p>Manual Data:</p>
+      <p>Name: <strong>Bilal ul mohsin</strong></p>
+      <p>
+        dailyBudget = 500 <br />
+        lunch = 200 <br />
+        cab = 100 <br />
+        snacks =50 <br />
+        bonus = 100
+      </p>
+    </main>
+    <script>
+      let firstName = "Bilal";
+      let lastName = "ul mohsin";
+      let firstNameLen = firstName.length;
+      let fullNameLen = firstNameLen + lastName.length;
+      console.log("👤 " + firstName + " " + lastName);
+      console.log("🔢First Name Length: " + firstNameLen);
+      console.log("🔢Last Name Length:" + lastName.length);
+      console.log("🔢Full Name Length: " + fullNameLen);
+      console.log("🔠Name Start With Character: " + firstName[0]);
+      console.log(
+        "🔠Name End With Character: " + lastName[lastName.length - 1]
+      );
+
+      let dailyBudget = 500;
+      let lunch = 200;
+      let cab = 100;
+      let snacks = 50;
+
+      let totalSpent = lunch + cab + snacks;
+      let remaining = dailyBudget - totalSpent;
+
+      console.log("💰 Daily Budget: ₹" + dailyBudget);
+      console.log("🧾 Total Spent: ₹" + totalSpent);
+      console.log("📉 Remaining: ₹" + remaining);
+
+      let bonus = 100;
+      dailyBudget += bonus;
+      console.log("🎁 New Budget after bonus: ₹" + dailyBudget);
+    </script>
+  </body>
+</html>
