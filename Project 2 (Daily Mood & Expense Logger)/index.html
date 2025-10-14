@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Daily Mood &amp; Expense Logger</title>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1 id="home">Daily&nbsp;Mood&nbsp;&amp;&nbsp;Expense&nbsp;Logger</h1>
+      <p>
+        <strong
+          >Track your spending &#128528; and emotional wellbeing
+          &#128560;</strong
+        >
+      </p>
+      <hr />
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#log-entry">Log Mood &amp; Expense</a>
+        <a href="#report">Reports</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <hr />
+    </header>
+    <main>
+      <br />
+      <h2>Track Your Day's Mood &amp; Spending</h2>
+      <form>
+        <fieldset id="log-entry">
+          <legend><h3>Day's Details</h3></legend>
+          <div>
+            <label for="name">Name: </label>
+            <input
+              type="text"
+              placeholder="Enter Your Name"
+              name="name"
+              id="name"
+            />
+          </div>
+          <br />
+          <div>
+            <label for="mood">Mood: </label>
+            <select name="mood" id="mood">
+              <option value="Happy">Happy</option>
+              <option value="Sad">Sad</option>
+              <option value="Stressed">Stressed</option>
+              <option value="Neutral">Neutral</option>
+            </select>
+          </div>
+          <br />
+          <div>
+            <label for="lunch"><strong>Expenses:</strong></label>
+            <div id="expenses">
+              <label for="lunch">Lunch: </label>
+              <input type="number" name="lunch" id="lunch" />
+            </div>
+            <div>
+              <label for="cab">Cab: </label>
+              <input type="number" name="cab" id="cab" />
+            </div>
+            <div>
+              <label for="snacks">Snacks: </label>
+              <input type="number" name="snacks" id="snacks" />
+            </div>
+          </div>
+          <br />
+          <input type="button" id="submit" value="submit" onclick="upUi()" />
+        </fieldset>
+      </form>
+      <fieldset id="report">
+        <legend><h3>Summary</h3></legend>
+        <table border="black">
+          <caption>
+            Log Table
+          </caption>
+          <thead>
+            <tr>
+              <th>Field</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Name</td>
+              <td id="tabName">Bilal</td>
+            </tr>
+            <tr>
+              <td>Mood</td>
+              <td id="tabMood">Stressed</td>
+            </tr>
+            <tr>
+              <td>Daily Budget</td>
+              <td id="tabDailyBudget">&#36;1000</td>
+            </tr>
+            <tr>
+              <td>Total Spent</td>
+              <td id="tabTotalSpent"></td>
+            </tr>
+            <tr>
+              <td>Remaining</td>
+              <td id="tabRemaining"></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Take Care Try to relax and spend wisely</p>
+      </fieldset>
+      <br />
+    </main>
+    <footer>
+      <hr />
+      <p id="contact">
+        Feel free to reach out:
+        <a href="mailto:tracker@budgetwise.org">tracker@budgetwise.org</a>
+        &copy; Budget Wise India 2025
+      </p>
+    </footer>
+  </body>
+</html>
