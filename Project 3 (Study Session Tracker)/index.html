@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-Us">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Study Session Tracker</title>
+  </head>
+  <body>
+    <header>
+      <h1>Study Session Tracker</h1>
+      <p>
+        Track your focus, time and progress across every study session with
+        clarity and ease
+      </p>
+      <nav>
+        <a href="#session-form">Add Session</a>&nbsp;|&nbsp;<a
+          href="#session-logs"
+          >Sessions Details</a
+        >&nbsp;|&nbsp;<a href="#session-summary">Session Summary</a>
+      </nav>
+      <hr />
+    </header>
+    <main>
+      <section id="session-form">
+        <form id="data-form">
+          <fieldset>
+            <h2><legend>Add Study Session</legend></h2>
+            <div>
+              <label for="subject">Choose Your Subject:</label>
+              <select id="subject" name="subject" required>
+                <option value="math">Math</option>
+                <option value="physics">Physics</option>
+                <option value="chemistry">Chemistry</option>
+                <option value="biology">Biology</option>
+                <option value="hindi">Hindi</option>
+                <option value="english">English</option>
+              </select>
+            </div>
+            <br />
+            <div>
+              <label for="date">Select Date:</label>
+              <input type="date" name="date" id="date" required />
+            </div>
+            <br />
+            <div>
+              <label for="time">Select Time:</label>
+              <input type="time" name="time" id="time" required />
+            </div>
+            <br />
+            <div>
+              <label for="duration">Enter Session Duration (Mins):</label>
+              <input type="number" name="duration" id="duration" required />
+            </div>
+            <br />
+            <input type="submit" />
+          </fieldset>
+        </form>
+      </section>
+      <br />
+      <section id="session-logs">
+        <fieldset>
+          <h2><legend>Study Sessions Details</legend></h2>
+          <table id="tab-func">
+            <tbody>
+              <tr>
+                <td>
+                  <input
+                    type="text"
+                    name="search"
+                    id="search"
+                    placeholder="Search Your Subject"
+                  />
+                </td>
+                <td>
+                  <input
+                    type="button"
+                    name="sortDuration"
+                    id="sort-duration"
+                    value="Sort By Duration"
+                  />
+                </td>
+                <td>
+                  <input
+                    type="button"
+                    name="sortDate"
+                    id="sort-date"
+                    value="Sort By Date"
+                  />
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <table border="black">
+            <thead>
+              <tr>
+                <th>Subject</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Duration</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="ses-log"></tbody>
+          </table>
+        </fieldset>
+      </section>
+      <br />
+      <section id="session-summary">
+        <fieldset>
+          <h2><legend>Sessions Summary</legend></h2>
+          <p>
+            <strong>Total Study Duration:</strong>
+            <span id="tot-tim">0</span> Minutes
+          </p>
+          <ul id="sub-sum"></ul>
+        </fieldset>
+      </section>
+    </main>
+    <footer>
+      <hr />
+      <p>&copy; 2025 Study Session Tracker. All Rights Reserved.</p>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
